@@ -1,0 +1,92 @@
+[
+  {
+    "id": 101,
+    "name": "Vegetable Spring Rolls",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "description": "Crispy vegetable spring rolls served with sweet chili sauce",
+    "image": null,
+    "category": { "id": 2, "name": "Chinese", "image": null },
+    "dishType": "APPETIZER"
+  },
+  {
+    "id": 102,
+    "name": "Chicken Wings",
+    "mealType": "STARTER",
+    "type": "NON_VEG",
+    "description": "Spicy buffalo chicken wings with ranch dip",
+    "image": null,
+    "category": { "id": 3, "name": "Continental", "image": null },
+    "dishType": "APPETIZER"
+  },
+  {
+    "id": 103,
+    "name": "Paneer Tikka",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "description": "Grilled paneer cubes marinated in Indian spices",
+    "image": null,
+    "category": { "id": 1, "name": "North Indian", "image": null },
+    "dishType": "APPETIZER"
+  },
+  {
+    "id": 1,
+    "name": "Kadhai Paneer",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes",
+    "image": null,
+    "category": { "id": 1, "name": "North Indian", "image": null },
+    "dishType": "CURRY"
+  },
+  {
+    "id": 2,
+    "name": "Butter Chicken",
+    "mealType": "MAIN COURSE",
+    "type": "NON_VEG",
+    "description": "Tender chicken in rich, creamy tomato-based curry",
+    "image": null,
+    "category": { "id": 1, "name": "North Indian", "image": null },
+    "dishType": "CURRY"
+  },
+  {
+    "id": 3,
+    "name": "Veg Fried Rice",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Stir-fried rice with vegetables and soy sauce",
+    "image": null,
+    "category": { "id": 2, "name": "Chinese", "image": null },
+    "dishType": "RICE"
+  },
+  {
+    "id": 4,
+    "name": "Grilled Salmon",
+    "mealType": "MAIN COURSE",
+    "type": "NON_VEG",
+    "description": "Perfectly grilled salmon served with lemon butter sauce",
+    "image": null,
+    "category": { "id": 3, "name": "Continental", "image": null },
+    "dishType": "FISH"
+  },
+  {
+    "id": 5,
+    "name": "Chocolate Lava Cake",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Warm chocolate cake with molten chocolate center",
+    "image": null,
+    "category": { "id": 4, "name": "Desserts", "image": null },
+    "dishType": "CAKE"
+  },
+  {
+    "id": 6,
+    "name": "Gulab Jamun",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Soft milk-solid dumplings soaked in sugar syrup",
+    "image": null,
+    "category": { "id": 1, "name": "North Indian", "image": null },
+    "dishType": "SWEET"
+  }
+]
